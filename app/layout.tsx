@@ -1,14 +1,10 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Merriweather } from "next/font/google";
 import "./globals.css";
+import Link from "next/link";
 
-const geistSans = Geist({
+const merriweather = Merriweather({
   variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
   subsets: ["latin"],
 });
 
@@ -23,11 +19,26 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="en">
+      <body className={` ${merriweather.className} min-h-full bg-amber-800 w-full`}>
+        <div className="bg-amber-800">
+          <header className="flex flex-row flex-wrap justify-around h-10 p-5 text-white w-full lg:w-1/4">
+            <p className="text-3xl font-bold">N</p>
+            <Link href="/">
+              <p>Home</p>
+            </Link>
+            <Link href="/projects">
+              <p>Projects</p>
+            </Link>
+            
+          </header>
+        </div>
+        {children}
+        <footer className="bg-amber-100 flex flex-col items-center justify-center p-10">
+          <p>Copyright @ 2026 Nicole </p>
+          <p>This webpage is designed and coded by Nicole Satiembre</p>
+        </footer>
+        </body>
     </html>
   );
 }
