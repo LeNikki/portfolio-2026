@@ -10,7 +10,7 @@ const caprasimo = Caprasimo({
 
 function TechStack() {
   return (
-    <div className="bg-amber-100 flex flex-row flex-wrap">
+    <div className="bg-amber-100 flex flex-col md:flex-row flex-wrap">
         <section className="w-1/2 md:full grid grid-cols-2 gap-10 p-10 pl-20">
          <Image
            className="transition-transform duration-300 hover:scale-110 hover:shadow-xl hover:rounded-lg"
@@ -67,6 +67,7 @@ function TechStack() {
                 <li key={5}>Postman API</li>
                 <li key={6}>MySQL</li>
                 <li key={7}>Social Media Video and Photo editor</li>
+                <li key={7}>Shopify, Tiktok Shop, Facebook Marketplace, Wordpress Woocommerce</li>
             </ul>
         </section>
     </div>

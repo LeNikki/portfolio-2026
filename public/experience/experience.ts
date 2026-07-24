@@ -14,8 +14,8 @@ const experience: Experience[]=[
     },
     {
         id:2,
-        place: "Cebu Reseller Price",
-        title: 'Social Media Manager  (2017-2022)',
+        place: "Cebu Reseller Price (2017-2022)",
+        title: 'Social Media Manager',
         work: 'It was a family business during the pandemic. I managed mostly the Facebook Page, Marketplace, and personally replied to customer queries and orders. Social media and video editing are my personal tech hobbies'
     },
     {
